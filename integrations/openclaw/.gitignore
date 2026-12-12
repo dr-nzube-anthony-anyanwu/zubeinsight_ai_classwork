@@ -1,0 +1,13 @@
+runtime/
+runtime-staging-*/
+runtime-backup-*/
+install.lock
+state/
+home/
+workspace/
+cache/
+tmp/
+state.old-usb/
+machine-root.txt
+lock/
+*.lock

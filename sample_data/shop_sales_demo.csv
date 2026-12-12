@@ -1,0 +1,18 @@
+order_id,order_date,region,product,revenue,customer_type
+S001,2026-08-03,Lagos,Rice 5kg,42000,new
+S002,2026-08-07,Abuja,Cooking oil,18000,repeat
+S003,2026-08-12,Kano,Rice 5kg,39000,repeat
+S004,2026-08-18,Lagos,Beans 2kg,15000,
+S005,2026-08-25,Port Harcourt,Cooking oil,21000,new
+S006,2026-09-02,Lagos,Rice 5kg,45000,repeat
+S007,2026-09-06,Abuja,Rice 5kg,40000,new
+S008,2026-09-11,Kano,Beans 2kg,14000,repeat
+S009,2026-09-19,Port Harcourt,Rice 5kg,43000,repeat
+S010,2026-09-27,Lagos,Cooking oil,20000,new
+S011,2026-10-01,Lagos,Rice 5kg,47000,repeat
+S012,2026-10-05,Abuja,Cooking oil,19000,repeat
+S013,2026-10-09,Kano,Rice 5kg,41000,new
+S014,2026-10-14,Port Harcourt,Beans 2kg,16000,repeat
+S015,2026-10-22,Lagos,Rice 5kg,46000,new
+S016,2026-10-29,Abuja,Rice 5kg,44000,repeat
+S016,2026-10-29,Abuja,Rice 5kg,44000,repeat

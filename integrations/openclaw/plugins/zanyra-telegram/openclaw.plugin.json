@@ -1,0 +1,32 @@
+{
+  "id": "zanyra-telegram",
+  "name": "ZANYRA Mini Telegram Assistant",
+  "description": "Week 11: Telegram -> OpenClaw -> ZANYRA Mini backend -> saved analysis -> PDF in Telegram.",
+  "version": "0.11.0",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "backendUrl": {
+        "type": "string"
+      },
+      "bridgeSecretFile": {
+        "type": "string"
+      }
+    }
+  },
+  "contracts": {
+    "tools": [
+      "zanyra_whoami",
+      "zanyra_use_project",
+      "zanyra_save_dataset",
+      "zanyra_analyse",
+      "zanyra_analysis_status",
+      "zanyra_send_report",
+      "zanyra_disconnect"
+    ]
+  }
+}

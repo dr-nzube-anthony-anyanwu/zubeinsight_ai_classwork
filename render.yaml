@@ -1,0 +1,43 @@
+# Week 13: the "recipe" Render reads to run the ZANYRA Mini backend (FastAPI).
+# Render -> New -> Blueprint -> pick this GitHub repository. Render then asks
+# you to type each value marked `sync: false` (the secrets). Those are never
+# written in this file, because this file is on GitHub for everyone to read.
+services:
+  - type: web
+    name: zanyra-mini-api
+    runtime: python
+    plan: free
+    # Frankfurt is the closest Render region to Lagos.
+    region: frankfurt
+    # The backend lives in the backend/ folder of this repository.
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    # Production settings: listen on every network card (0.0.0.0), on the port
+    # Render chooses ($PORT), and no --reload (that is only for coding).
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    # Render calls this to know the API is alive before sending visitors.
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      # Not secret: plain settings.
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: AUTOMATION_TIMEZONE
+        value: Africa/Lagos
+      # Production setting: switch OFF the Weeks 6-9 routes that need no sign-in
+      # (they would let any stranger spend our OpenRouter credit).
+      - key: OPEN_DEMO_ROUTES
+        value: "false"
+      # Typed in on Render (sync: false = "ask me, do not store in Git").
+      # Your Vercel address, e.g. https://zanyra-mini.vercel.app (no slash at the end).
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      # The real secrets. Optional: without them the app writes a local summary.
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_MODEL
+        sync: false

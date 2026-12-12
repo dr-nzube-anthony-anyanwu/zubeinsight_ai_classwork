@@ -1,0 +1,11 @@
+visit_id,visit_date,service,revenue,payment_status,patient_age
+V001,2026-08-03,Eye examination,15000,paid,34
+V002,2026-08-05,Spectacles,45000,paid,52
+V003,2026-08-11,Contact lenses,30000,pending,27
+V004,2026-08-19,Eye examination,15000,paid,61
+V005,2026-09-02,Spectacles,,paid,45
+V006,2026-09-02,Spectacles,,paid,45
+V007,2026-09-14,Eye examination,15000,paid,19
+V008,2026-09-21,Glaucoma test,20000,paid,70
+V009,2026-09-28,Contact lenses,30000,paid,
+V010,2026-09-30,Spectacles,52000,refunded,38

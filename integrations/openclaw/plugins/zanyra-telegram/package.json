@@ -1,0 +1,15 @@
+{
+  "name": "zanyra-telegram",
+  "version": "0.11.0",
+  "private": true,
+  "description": "ZANYRA Mini Week 11: Telegram Analytics Assistant tools and hooks for this project's OpenClaw.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/bridge.test.mjs"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}

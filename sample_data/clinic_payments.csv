@@ -1,0 +1,9 @@
+visit_id,service,amount_paid_ngn
+V001,Consultation,5000
+V002,Consultation,8000
+V003,Consultation,10000
+V004,Refraction,3000
+V005,Refraction,4000
+V006,Glasses,10000
+V007,Glasses,12000
+V008,Glasses,8000

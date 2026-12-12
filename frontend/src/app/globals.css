@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* ZubeVision colours. Use them as bg-navy, text-teal, border-blue, bg-surface ... */
+@theme {
+  --color-navy: #0a2540;
+  --color-teal: #008c99;
+  /* Darker teal for text and buttons: #008C99 on white is too light for small text. */
+  --color-teal-dark: #006b75;
+  --color-blue: #3a86ff;
+  --color-surface: #f5f7fa;
+}
+
+@layer components {
+  .btn-primary {
+    @apply rounded-lg bg-teal-dark px-4 py-2 font-semibold text-white shadow-sm hover:bg-navy disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-secondary {
+    @apply rounded-lg border border-navy bg-white px-4 py-2 font-semibold text-navy hover:bg-surface disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .link {
+    @apply font-semibold text-teal-dark underline underline-offset-2 hover:text-navy;
+  }
+
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-navy;
+  }
+}
+
+/* A clearly visible keyboard focus ring on everything that can be focused. */
+:focus-visible {
+  outline: 3px solid var(--color-blue);
+  outline-offset: 2px;
+}

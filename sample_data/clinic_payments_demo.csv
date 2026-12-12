@@ -1,0 +1,9 @@
+visit_id,visit_date,service,amount_paid
+V001,2026-09-01,Consultation,5000
+V002,2026-09-02,Refraction,3000
+V003,2026-09-03,Glasses,12000
+V004,2026-09-04,Consultation,5000
+V005,2026-10-01,Consultation,6000
+V006,2026-10-02,Refraction,4000
+V007,2026-10-03,Glasses,18000
+V008,2026-10-04,Consultation,7000
